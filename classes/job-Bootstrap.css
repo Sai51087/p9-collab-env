@@ -1,0 +1,30 @@
+body {
+  background: #f5f7fb;
+}
+.move-right{
+  margin-left: 300px;
+}
+
+.sidebar {
+  background: linear-gradient(180deg, #1f2937, #111827);
+  height: 1000px;
+  
+
+}
+
+.sidebar input,
+.sidebar select {
+  background: #1f2937;
+  color: #fff;
+  border: none;
+}
+
+.sidebar li {
+  cursor: pointer;
+}
+
+.active-link {
+  background: #0d6efd;
+  padding: 6px;
+  border-radius: 4px;
+}

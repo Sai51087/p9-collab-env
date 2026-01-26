@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #e6eff6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main card */
+.wrapper {
+    width: 700px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Top section */
+.top {
+    padding: 35px;
+}
+
+.top h1 {
+    color: #2ab2af;
+    margin-bottom: 15px;
+}
+
+.top h3 {
+    color: #c0df34;
+    margin-bottom: 15px;
+}
+
+.top p {
+    color: #7b8b8e;
+    line-height: 1.6;
+}
+
+/* Bottom section */
+.bottom {
+    display: flex;
+    color: #ffffff;
+}
+
+/* Subscription box */
+.subscription {
+    width: 50%;
+    background-color: #2ab2af;
+    padding: 35px;
+}
+
+.subscription h2 {
+    margin-bottom: 15px;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.amount {
+    font-size: 36px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.period {
+    opacity: 0.8;
+}
+
+.subscription p {
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.subscription button {
+    width: 100%;
+    padding: 14px;
+    background-color: #c0df34;
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.subscription button:hover {
+    background-color: #b2d62f;
+}
+
+/* Why us box */
+.why-us {
+    width: 50%;
+    background-color: #4bbebc;
+    padding: 35px;
+}
+
+.why-us h2 {
+    margin-bottom: 15px;
+}
+
+.why-us ul {
+    list-style: none;
+}
+
+.why-us li {
+    margin-bottom: 8px;
+    opacity: 0.9;
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>E-Shop (Grid)</title>
+  <link rel="stylesheet" href="Eshop-grid.css" />
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">E-Shop</div>
+  <nav class="menu">
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Contact</a>
+    <a href="#">Account</a>
+  </nav>
+  <div class="cart-icon">🛒</div>
+</header>
+
+<main class="page">
+
+  <!-- Filters -->
+  <aside class="filters">
+    <h3>Filters</h3>
+
+    <label>Category</label>
+    <select>
+      <option>All</option>
+      option>Electronics</option>
+        <option>Fashion</option>
+    </select>
+
+    <label>Price Range</label>
+    <input type="range">
+
+    <label>Rating</label>
+    <select>
+      <option>Any</option>
+    </select>
+  </aside>
+
+  <!-- Products -->
+  <section class="products">
+    <div class="product">
+      <div class="img">
+         <img class="images" src="../images/dress4.jpeg">
+      </div>
+      <h4>Product 1</h4>
+      <p class="price">$49.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="img">
+         <img class="images" src="../images/dress3.jpeg">
+      </div>
+      <h4>Product 2</h4>
+      <p class="price">$29.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="img">
+         <img class="images" src="../images/dress1.jpeg">
+      </div>
+      <h4>Product 3</h4>
+      <p class="price">$59.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="img">
+        <img class="images" src="../images/dress2.jpeg">
+      </div>
+      <h4>Product 4</h4>
+      <p class="price">$89.99</p>
+      <button>Add to Cart</button>
+    </div>
+  </section>
+
+  <!-- Cart -->
+  <aside class="cart">
+    <h3>Your Cart</h3>
+
+    <div class="item">
+      <span>Product 1</span><span>$49.99</span>
+    </div>
+
+    <div class="item">
+      <span>Product 2</span><span>$29.99</span>
+    </div>
+
+    <hr>
+
+    <div class="total">
+      <strong>Total:</strong>
+      <strong>$79.98</strong>
+    </div>
+
+    <button class="checkout">Checkout</button>
+  </aside>
+
+</main>
+
+<footer class="footer">
+  © 2026 E-Shop. All rights reserved.
+</footer>
+
+</body>
+</html>

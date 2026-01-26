@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>JobFindr</title>
+  <link rel="stylesheet" href="job.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-left">
+      <h2 class="logo">JobFindr</h2>
+      <nav class="nav-link">
+        <a>Jobs</a>
+        <a>Companies</a>
+        <a>Resources</a>
+        <a>Help Center</a>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      
+
+      <div class="notification">
+        🔔 <span class="badge">3</span>
+      </div>
+
+      <div class="avatar">JD</div>
+    </div>
+  </header>
+ <div class="nav-search">
+        <input type="text" placeholder="Search jobs, companies, roles..." />
+        <button>Search</button>
+      </div> 
+  <!-- MAIN  GRID -->
+  <main class="layout">
+
+    <!-- LEFT SIDEBAR -->
+   <!---- <aside class="sidebar">
+      <h3>Filter Jobs</h3>
+
+      <input placeholder="Keyword, skill or company..." />
+      <select><option>All Job Types</option></select>
+      <select><option>All Locations</option></select>
+      <select><option>All Experience</option></select>
+
+      <button class="apply-filters">Apply Filters</button>
+
+      <h4>Quick Links</h4>
+      <ul>
+        <li class="active">Job Feed</li>
+        <li>My Applications</li>
+        <li>Saved Jobs</li>
+        <li>Interviews</li>
+        <li>Settings</li>
+      </ul>
+    </aside>
+-->
+
+
+<aside class="filter-card">
+  <h3 class="filter-title">Filter Jobs</h3>
+
+  <input class="key" type="text" placeholder="Keyword, skill or company..." />
+
+  <select>
+    <option>All Job Types</option>
+  </select>
+
+  <select>
+    <option>All Locations</option>
+  </select>
+
+  <select>
+    <option>All Experience</option>
+  </select>
+
+  <button class="apply-btn">Apply Filters</button>
+
+  <div class="quick-links">
+    <h4>Quick Links</h4>
+    <a >Job Feed</a>
+    <a>My Applications</a>
+    <a>Saved Jobs</a>
+    <a>Interviews</a>
+    <a>Settings</a>
+  </div>
+</aside>
+    <!-- JOB LIST -->
+    <section class="jobs">
+
+      <div class="job-card">
+        <div>
+          <h3>Senior UI/UX Designer</h3>
+          <p class="meta">BlueSky Labs • Remote • Full-time</p>
+          <p class="salary">$120k–$135k</p>
+          <p class="desc">
+            Lead high-impact projects for our SaaS platform and collaborate with product teams.
+          </p>
+          <div class="tags">
+            <span>Figma</span><span>Leadership</span><span>SaaS</span>
+          </div>
+        </div>
+
+        <div class="job-actions">
+          <button class="apply">Apply Now</button>
+          <button class="save">Save</button>
+        </div>
+      </div>
+
+      <div class="job-card">
+        <div>
+          <h3>Backend Engineer (Python)</h3>
+          <p class="meta">HealthNext • New York • Hybrid</p>
+          <p class="salary">$130k–$150k</p>
+          <p class="desc">
+            Architect APIs and optimize systems for scalable digital platforms.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>APIs</span><span>Django</span>
+          </div>
+        </div>
+
+        <div class="job-actions">
+          <button class="apply">Apply Now</button>
+          <button class="saved">Saved</button>
+        </div>
+      </div>
+
+
+       <div class="job-card">
+        <div>
+          <h3>Senior UI/UX Designer</h3>
+          <p class="meta">BlueSky Labs • Remote • Full-time</p>
+          <p class="salary">$120k–$135k</p>
+          <p class="desc">
+            Lead high-impact projects for our SaaS platform and collaborate with product teams.
+          </p>
+          <div class="tags">
+            <span>Figma</span><span>Leadership</span><span>SaaS</span>
+          </div>
+        </div>
+
+        <div class="job-actions">
+          <button class="apply">Apply Now</button>
+          <button class="save">Save</button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- RIGHT PANEL -->
+    <aside class="right-panel">
+
+      <div class="card">
+        <h3>My Profile</h3>
+        <p><strong>Jane Doe</strong></p>
+        <div class="tags">
+          <span>UX Design</span><span>JavaScript</span><span>Python</span><span>Agile</span>
+        </div>
+
+        <label class="file-upload">
+          Resume:
+          <input type="file" />
+        </label>
+      </div>
+
+      <div class="card">
+        <h3>Messages</h3>
+        <p><strong>Recruiter A:</strong> Can we schedule an interview?</p>
+        <p><strong>Recruiter B:</strong> Tell me more about your Figma experience.</p>
+        <input class="message-input" placeholder="Type a message..." />
+      </div>
+
+      <div class="card">
+        <h3>Saved Jobs</h3>
+        <ul>
+          <li>Backend Engineer (Python)</li>
+          <li>Digital Marketing Analyst</li>
+        </ul>
+      </div>
+
+    </aside>
+
+  </main>
+
+</body>
+</html>

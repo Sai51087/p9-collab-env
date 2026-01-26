@@ -1,0 +1,298 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding-left: 300px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-link{
+    margin-left: 500px;
+}
+
+.logo {
+  color: #0284c7;
+}
+
+nav a {
+  margin-right: 18px;
+  cursor: pointer;
+}
+
+nav .active {
+  border-bottom: 2px solid #0284c7;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* SEARCH BAR SIZE FIX */
+.nav-search {
+  display: flex;
+  gap: 8px;
+  margin-top: 30px;
+  margin-left: 500px;
+}
+
+.nav-search input {
+  height: 44px;
+  width: 260px;
+  padding: 0 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.nav-search button {
+  height: 44px;
+  padding: 0 20px;
+  background: #0284c7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.notification {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: red;
+  color: white;
+  font-size: 10px;
+  padding: 2px 5px;
+  border-radius: 50%;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+/* GRID LAYOUT */
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr 320px;
+  gap: 24px;
+  padding: 24px 24px 24px 0;
+  align-items: start;
+}
+
+/* SIDEBAR *
+.sidebar {
+  background: #1f2937;
+  color: white;
+  padding: 16px;
+  border-radius: 8px;
+  align-self: start;
+  padding-bottom: 500px;
+  position: sticky;
+  
+}
+
+.sidebar input,
+.sidebar select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.apply-filters {
+  width: 100%;
+  padding: 10px;
+  background: #0284c7;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.sidebar .active {
+  background: #374151;
+  padding: 6px;
+  border-radius: 4px;
+}*/
+
+/* FILTER CARD */
+.filter-card {
+  width: 240px;               /* 👈 IMPORTANT (matches image) */
+  background: #1f2937;
+  padding: 16px;
+  border-radius: 8px;
+  color: white;
+  height: 1000px;   
+  margin-top: -200px;
+  
+}
+
+/* TITLE */
+.filter-title {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+/* INPUTS & SELECT */
+.filter-card input,
+.filter-card select {
+  width: 100%;
+  height: 38px;               /* 👈 compact like image */
+  margin-bottom: 10px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+}
+.filter-card .key{
+    width: 500px;
+    
+}
+
+/* APPLY BUTTON */
+.apply-btn {
+  width: 100%;
+  height: 40px;
+  background: #0284c7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  margin: 8px 0 16px;
+  cursor: pointer;
+}
+
+/* QUICK LINKS */
+.quick-links h4 {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.quick-links a {
+  display: block;
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  color: #e5e7eb;
+  margin-bottom: 4px;
+}
+
+.quick-links a.active {
+  background: #374151;
+}
+
+/* JOB CARDS */
+.jobs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.job-card {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.job-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.apply {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.save {
+  background: #eab308;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.saved {
+  background: #0284c7;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* TAGS */
+.tags span {
+  background: #e5f3ff;
+  padding: 4px 8px;
+  border-radius: 12px;
+  margin-right: 6px;
+  font-size: 12px;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-top: -90px;
+  margin-bottom: 90px;
+}
+
+.file-upload input {
+  display: block;
+  margin-top: 8px;
+}
+
+.message-input {
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px;
+}

@@ -1,0 +1,66 @@
+.about-section {
+  padding: 60px 0;
+  background: #f4f4f4;
+}
+
+.projects {
+  padding: 60px 0;
+
+  .project-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+}
+
+.project-card {
+  flex: 1 1 calc(33.333% - 20px);
+  border: 1px solid #ddd;
+  padding: 20px;
+  text-align: center;
+}
+
+.contact-section {
+  background: #333;
+  color: #fff;
+  padding: 60px 0;
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin: auto;
+
+    input,
+    textarea {
+      padding: 10px;
+      border: none;
+    }
+
+    button {
+      background: #0d6efd;
+      color: #fff;
+      padding: 10px;
+      border: none;
+    }
+  }
+}
+
+.footer {
+  background: #222;
+  padding: 20px;
+
+  a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .project-card {
+    flex: 1 1 100%;
+  }
+}

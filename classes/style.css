@@ -1,0 +1,75 @@
+*{
+   margin: 0;
+   padding: 0;
+}
+#wrapper{
+   margin: auto;
+}
+header{
+   background-color: palegreen;
+   text-align: center;
+   height: 40px;
+}
+nav{
+   width: 120%;
+   background-color: aqua;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 12px;
+}
+
+
+nav ul li a:hover {
+  background-color: #555;
+  border-radius: 4px;
+}
+
+
+.Services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+  padding: 10px;
+}
+
+
+.Service {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+
+.Service h1 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.Services::after
+{
+   clear: both;
+   display: block;
+   content: * *;
+}
+.Service p {
+  font-size: 14px;
+  color: #555;
+}
+footer{
+   width: 100%;
+   background-color: aquamarine;
+   text-align: center;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    .container{
+        width:900px;
+        margin: 0 auto;
+        display: grid;
+        height: 500px;
+        grid-template-columns: repeat(3,1fr);
+        grid-template-rows: repeat (3,1fr);
+        grid-row-gap: 30px;
+        grid-column-gap: 30px;
+
+    .item1 {
+        background-color: red;
+}
+.item2 {
+    background-color: yellowgreen;
+    grid-column: 2/3;
+    grid-row: 2/3;
+   
+}
+.item3 {
+    background-color: blue;
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.item4 {
+
+    background-color: goldenrod;
+    grid-column: 3/4;
+    grid-row: 1/2;
+}
+.item5 {
+    background-color: khaki;
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+.item6{
+    background-color: gray;
+
+}
+
+</style>
+</head>
+<body>
+<div class="container">
+<div class="item item1">one</div>
+<div class="item item2">two</div>
+<div class="item item3">three</div>
+<div class="item item4">four</div>
+<div class="item item5">five</div>
+<div class="item item6">six</div>
+
+</div>
+</body>
+</html>

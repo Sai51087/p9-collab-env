@@ -1,0 +1,123 @@
+.header{
+    height: 55px;
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     position: fixed;
+     top: 0;
+     right: 0;
+     left: 0;
+     background-color: white;
+     border-bottom-color:rgb(218, 212, 212) ;
+     border-bottom-style: solid;
+     border-bottom-width:1px ;
+     z-index: 100;
+
+     
+}
+
+.middle{
+   
+     display: flex;
+     flex: 1;
+     margin-left: 70px;
+     margin-right: 30px;
+     max-width: 500px;
+     align-items: center;
+}
+
+.searchbar{
+    flex: 1;
+    height: 25px;
+     border-color: rgb(218, 209, 209);
+     border-radius: 3px;
+     border-style: solid;
+     width:0;
+
+}
+
+
+.left-sec{
+    justify-content: space-between;
+   display: flex;
+   align-items: center;
+     width: 150px;
+     margin-right: 24px;
+     flex-shrink: 0;
+     
+}
+
+.right-sec{
+   
+    align-items: center;
+    display: flex;
+    
+   
+    width: 200px;
+}
+
+.hamburger{
+    height: 30px;
+    width: 20px;
+    margin-right: 25px;
+    margin-left: 10px;
+    
+}
+
+.youtube-logo{
+    height: 50px;
+    width: 80px;
+}
+
+.search{
+    height: 20px;
+    width: 30px;
+    
+  
+}
+
+.voice{
+    height: 15px;
+    width: 30px;
+    margin-top: 3px;
+    
+}
+
+.search-button{
+     margin-right: 25px;
+      border-color: rgb(218, 209, 209);
+     border-radius: 3px;
+     border-style: solid;
+     background-color: rgb(252, 249, 249);
+    
+}
+
+.voice-button{
+     border-color: rgb(218, 209, 209);
+     border-radius: 3px;
+     border-style: solid;
+     background-color: rgb(252, 235, 235);
+     border-radius: 20px;
+     border: 0;
+
+}
+.upload{
+    height: 15px;
+    width: 30px;
+   
+}
+
+.notify{
+     height: 15px;
+    width: 30px;
+    
+   
+
+}
+
+.acc{
+     height: 25px;
+    width: 40px;
+    border-radius: 20px;
+}
+
